@@ -9,12 +9,12 @@ The public pages for the SitterLog iOS app, served by GitHub Pages:
 The app links to the privacy policy from Settings, so keep that path stable.
 The app's source lives in a separate, private repository.
 
-## Before the home page goes live (after 1.0 is on the App Store)
+## The home page
 
-`index.html` holds two placeholders, `APP_STORE_URL` (the badge link) and `APP_ID` (the Smart
-App Banner). Fill both from
-`https://itunes.apple.com/lookup?bundleId=com.kathryn.SitterAssistant&country=us`, which returns
-`trackViewUrl` and `trackId` once the app is live, and check neither word remains before merging.
+The App Store badge links to
+`https://apps.apple.com/us/app/sitterlog-pet-sitting-helper/id6788179868`, and the Smart App
+Banner uses `app-id=6788179868` (filled 2026-12-03, when 1.0 went live). Both come from
+`https://itunes.apple.com/lookup?id=6788179868&country=us`.
 
 - The badge is Apple's official artwork (`images/app-store-badge.svg`, from Apple's marketing
   toolbox). Don't recolor or redraw it.
