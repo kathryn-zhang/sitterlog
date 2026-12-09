@@ -63,3 +63,25 @@ main.wide > section:not(.shots):not(.pillars) { max-width: 680px; }
 }
 .founder p:first-child { font-size: 19px; margin-top: 0; }
 mark { background: #ffe58a; color: #1f2421; padding: 0 3px; border-radius: 3px; }
+
+/* Guides */
+.note {
+  margin: 24px 0; padding: 4px 20px; border: 1px solid var(--rule); border-radius: 12px;
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+.note p { font-size: 15px; }
+.toc { margin: 24px 0; padding: 4px 20px; border-left: 3px solid var(--rule); }
+.toc p { margin-bottom: 4px; }
+.toc ol { margin-top: 0; padding-left: 22px; font-size: 15px; }
+.article h2 { scroll-margin-top: 16px; }
+.table-wrap { overflow-x: auto; margin: 16px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule); }
+thead th { color: var(--muted); font-weight: 600; font-size: 14px; }
+tbody th { font-weight: 600; white-space: nowrap; padding-right: 16px; }
+@media (max-width: 520px) { tbody th { white-space: normal; } }
+.checklist li { margin-bottom: 4px; }
+.guides { list-style: none; padding: 0; }
+.guides li { margin: 20px 0; }
+.guides a { font-size: 19px; font-weight: 600; }
+.guides .meta { margin-top: 4px; }
