@@ -21,3 +21,14 @@ Banner uses `app-id=6788179868` (filled 2026-12-03, when 1.0 went live). Both co
 - Screenshots in `images/` are the App Store captures (fictional records), resized to 660 px.
   Re-export them when the app's screens change visibly.
 - Don't name booking platforms beyond what a feature factually does, and no platform logos.
+
+## Guides and search
+
+- `guides/` holds articles for sitters. Each has a canonical URL, Open Graph tags and `Article`
+  structured data, and is listed in `sitemap.xml` with its `lastmod`. Add new guides to
+  `guides/index.html`, the sitemap, and the home page where it fits.
+- Tax wording follows the app's rules: general information only, a "not tax advice" note at
+  the top, and never "your deduction", "tax-ready", "ready to file", "IRS-compliant",
+  "audit-proof" or "guaranteed accurate" as claims.
+- Re-check rates and thresholds every December (IRS mileage notices, Form 1099-K guidance) and
+  update the page's "Updated" date, `dateModified` and the sitemap `lastmod`.
