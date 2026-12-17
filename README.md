@@ -32,3 +32,10 @@ Banner uses `app-id=6788179868` (filled 2026-12-03, when 1.0 went live). Both co
   "audit-proof" or "guaranteed accurate" as claims.
 - Re-check rates and thresholds every December (IRS mileage notices, Form 1099-K guidance) and
   update the page's "Updated" date, `dateModified` and the sitemap `lastmod`.
+
+## Visitor counter
+
+Every page loads Cloudflare Web Analytics (cookie-free) just before `</body>`, with the
+site's beacon token. A new page needs the same script tag, or its visits go uncounted.
+It is disclosed on the privacy page under "This website"; if the provider or what it
+records changes, update that section and the policy's effective date.
